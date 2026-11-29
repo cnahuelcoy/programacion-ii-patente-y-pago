@@ -1,0 +1,35 @@
+classDiagram
+direction TB
+class ABC {
+  <<abc>>
+}
+class ModalidadCobro {
+  <<abstract>>
+  +calcular_importe(datetime ingreso, datetime salida) int*
+}
+class CobroPorMinuto {
+  -int __tarifa
+  +int tarifa
+  +__init__(int tarifa)
+  +calcular_importe(datetime ingreso, datetime salida) int
+}
+class CobroDiario {
+  -int __tarifa
+  +int tarifa
+  +__init__(int tarifa)
+  +calcular_importe(datetime ingreso, datetime salida) int
+}
+class CobroMensual {
+  -int __tarifa
+  +int tarifa
+  +__init__(int tarifa)
+  +calcular_importe(datetime ingreso, datetime salida) int
+  +calcular_importe_contratacion() int
+}
+ABC <|-- ModalidadCobro
+ModalidadCobro <|-- CobroPorMinuto
+ModalidadCobro <|-- CobroDiario
+ModalidadCobro <|-- CobroMensual
+note for ModalidadCobro "calcular_importe es abstracto. Todas las modalidades usan el mismo contrato."
+note for CobroDiario "Las tres clases concretas exponen tarifa con @property y setter. La tarifa es un entero positivo; bool se rechaza."
+note for CobroMensual "La contratación genera un pago. Una estadía cubierta tiene importe adicional cero."

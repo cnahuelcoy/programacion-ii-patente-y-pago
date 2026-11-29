@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1190.5511811023623" height="841.8897637795277" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1190 841" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1190.5511811023623" height="841.8897637795277"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-841)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1190.5511811023623" height="841.8897637795277" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="50" y="804.8897637795277" style="font-family: Helvetica-Bold; font-size: 20px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1609) scale(1,-1)">PATENTE Y PAGO</text>
+			<text x="50" y="783.8897637795277" style="font-family: Helvetica; font-size: 12px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1567) scale(1,-1)">Diagrama de clases / Interfaz Tkinter y pantallas</text>
+			<text x="1119.1451811023624" y="804.8897637795277" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1609) scale(1,-1)">3 / 4</text>
+			<path d="M 50,771.889764 L 1140.551181,771.889764 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="50" y="23" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,46) scale(1,-1)">+ público   - privado (__atributo)   # uso interno (_atributo, convención Python)</text>
+			<text x="909.0847811023623" y="23" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,46) scale(1,-1)">Base main: b823c66 + integración cnahuelcoy | 29/11/2026</text>
+			<path d="M 840,695 L 895,695 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 895,695 L 895,678 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 895,678 L 940,678 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<polygon points="940 678, 928 684, 928 672" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 570,575 L 570,535 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<polygon points="570 575, 574 569, 570 563, 566 569" style="stroke: rgb(9%,14%,21%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,14%,21%); fill-rule: evenodd;"/>
+			<path d="M 155,535 L 1035,535 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="582" y="556" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1112) scale(1,-1)">1</text>
+			<path d="M 155,535 L 155,500 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="163" y="510" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1020) scale(1,-1)">1</text>
+			<path d="M 155,200 L 155,145 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 375,535 L 375,500 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="383" y="510" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1020) scale(1,-1)">1</text>
+			<path d="M 375,200 L 375,145 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 595,535 L 595,500 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="603" y="510" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1020) scale(1,-1)">1</text>
+			<path d="M 595,200 L 595,145 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 815,535 L 815,500 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="823" y="510" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1020) scale(1,-1)">0..1</text>
+			<path d="M 815,200 L 815,145 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 1035,535 L 1035,500 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="1043" y="510" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1020) scale(1,-1)">0..1</text>
+			<path d="M 1035,200 L 1035,145 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 155,145 L 1035,145 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 595,145 L 595,110 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<polygon points="595 110, 601 122, 589 122" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<g transform="">
+				<rect x="940" y="650" width="185" height="55" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="940" y="663" width="185" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,22%,41%); fill-rule: evenodd;"/>
+				<text x="990.974" y="691" style="font-family: Helvetica; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1382) scale(1,-1)">&lt;&lt;tkinter / externo&gt;&gt;</text>
+				<text x="1024.9145" y="674" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1348) scale(1,-1)">Tk</text>
+			</g>
+			<g transform="">
+				<rect x="300" y="575" width="540" height="170" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="300" y="713" width="540" height="32" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,22%,41%); fill-rule: evenodd;"/>
+				<text x="517.259" y="724" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1448) scale(1,-1)">VentanaPrincipal</text>
+				<text x="311" y="695" style="font-family: Courier; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1390) scale(1,-1)"># _pestanas: ttk.Notebook</text>
+				<text x="311" y="682" style="font-family: Courier; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1364) scale(1,-1)">+ pantalla_vehiculos: PantallaVehiculos</text>
+				<text x="311" y="669" style="font-family: Courier; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1338) scale(1,-1)">+ pantalla_ingresos: PantallaIngresos</text>
+				<text x="311" y="656" style="font-family: Courier; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1312) scale(1,-1)">+ pantalla_salidas: PantallaSalidas</text>
+				<text x="311" y="643" style="font-family: Courier; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1286) scale(1,-1)">+ pantalla_suscripciones: PantallaSuscripciones [0..1]</text>
+				<text x="311" y="630" style="font-family: Courier; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1260) scale(1,-1)">+ pantalla_presentes: PantallaPresentes [0..1]</text>
+				<path d="M 300,621 L 840,621 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<text x="311" y="605" style="font-family: Courier; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1210) scale(1,-1)">+ __init__(...)</text>
+			</g>
+			<g transform="">
+				<rect x="50" y="200" width="210" height="300" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="50" y="468" width="210" height="32" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,22%,41%); fill-rule: evenodd;"/>
+				<text x="99.3665" y="479" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,958) scale(1,-1)">PantallaVehiculos</text>
+				<text x="61" y="450" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,900) scale(1,-1)">+ COLUMNAS: tuple {static}</text>
+				<text x="61" y="437.6" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,875) scale(1,-1)">+ CAMPOS: tuple {static}</text>
+				<text x="61" y="425.20000000000005" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,850) scale(1,-1)"># _registrar_vehiculo: Callable</text>
+				<text x="61" y="412.80000000000007" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,825) scale(1,-1)"># _listar_vehiculos: Callable</text>
+				<text x="61" y="400.4000000000001" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,800) scale(1,-1)"># _variables: dict</text>
+				<text x="61" y="388.0000000000001" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,776) scale(1,-1)"># _entradas: dict</text>
+				<text x="61" y="375.60000000000014" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,751) scale(1,-1)"># _tabla: ttk.Treeview</text>
+				<path d="M 50,367.2 L 260,367.2 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<text x="61" y="351.20000000000016" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,702) scale(1,-1)"># _crear_formulario()</text>
+				<text x="61" y="338.8000000000002" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,677) scale(1,-1)"># _crear_tabla()</text>
+				<text x="61" y="326.4000000000002" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,652) scale(1,-1)">+ registrar()</text>
+				<text x="61" y="314.0000000000002" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,628) scale(1,-1)">+ actualizar_tabla()</text>
+				<text x="61" y="301.60000000000025" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,603) scale(1,-1)">+ limpiar_formulario()</text>
+			</g>
+			<g transform="">
+				<rect x="270" y="200" width="210" height="300" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="270" y="468" width="210" height="32" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,22%,41%); fill-rule: evenodd;"/>
+				<text x="322.9805" y="479" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,958) scale(1,-1)">PantallaIngresos</text>
+				<text x="281" y="450" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,900) scale(1,-1)">+ MODALIDADES: tuple {static}</text>
+				<text x="281" y="437.6" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,875) scale(1,-1)"># _registrar_ingreso: Callable</text>
+				<text x="281" y="425.20000000000005" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,850) scale(1,-1)"># _variables: dict</text>
+				<text x="281" y="412.80000000000007" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,825) scale(1,-1)"># _resultado: tk.StringVar</text>
+				<text x="281" y="400.4000000000001" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,800) scale(1,-1)"># _entrada_patente: ttk.Entry</text>
+				<path d="M 270,392 L 480,392 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<text x="281" y="376.0000000000001" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,752) scale(1,-1)"># _crear_formulario()</text>
+				<text x="281" y="363.60000000000014" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,727) scale(1,-1)">+ poner_fecha_actual()</text>
+				<text x="281" y="351.20000000000016" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,702) scale(1,-1)">+ registrar()</text>
+			</g>
+			<g transform="">
+				<rect x="490" y="200" width="210" height="300" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="490" y="468" width="210" height="32" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,22%,41%); fill-rule: evenodd;"/>
+				<text x="547.3095" y="479" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,958) scale(1,-1)">PantallaSalidas</text>
+				<text x="501" y="450" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,900) scale(1,-1)"># _registrar_salida: Callable</text>
+				<text x="501" y="437.6" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,875) scale(1,-1)"># _variables: dict</text>
+				<text x="501" y="425.20000000000005" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,850) scale(1,-1)"># _resultado: tk.StringVar</text>
+				<text x="501" y="412.80000000000007" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,825) scale(1,-1)"># _entrada_patente: ttk.Entry</text>
+				<path d="M 490,404.4 L 700,404.4 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<text x="501" y="388.4000000000001" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,776) scale(1,-1)"># _crear_formulario()</text>
+				<text x="501" y="376.0000000000001" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,752) scale(1,-1)">+ poner_fecha_actual()</text>
+				<text x="501" y="363.60000000000014" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,727) scale(1,-1)">+ registrar()</text>
+			</g>
+			<g transform="">
+				<rect x="710" y="200" width="210" height="300" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="710" y="468" width="210" height="32" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,22%,41%); fill-rule: evenodd;"/>
+				<text x="745.6385" y="479" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,958) scale(1,-1)">PantallaSuscripciones</text>
+				<text x="721" y="450" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,900) scale(1,-1)"># _contratar_suscripcion: Callable</text>
+				<text x="721" y="437.6" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,875) scale(1,-1)"># _variables: dict</text>
+				<text x="721" y="425.20000000000005" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,850) scale(1,-1)"># _resultado: tk.StringVar</text>
+				<text x="721" y="412.80000000000007" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,825) scale(1,-1)"># _entrada_patente: ttk.Entry</text>
+				<path d="M 710,404.4 L 920,404.4 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<text x="721" y="388.4000000000001" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,776) scale(1,-1)"># _crear_formulario()</text>
+				<text x="721" y="376.0000000000001" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,752) scale(1,-1)">+ poner_fecha_actual()</text>
+				<text x="721" y="363.60000000000014" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,727) scale(1,-1)">+ contratar()</text>
+			</g>
+			<g transform="">
+				<rect x="930" y="200" width="210" height="300" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="930" y="468" width="210" height="32" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,22%,41%); fill-rule: evenodd;"/>
+				<text x="979.0025" y="479" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,958) scale(1,-1)">PantallaPresentes</text>
+				<text x="941" y="450" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,900) scale(1,-1)">+ COLUMNAS: tuple {static}</text>
+				<text x="941" y="437.6" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,875) scale(1,-1)"># _listar_vehiculos_presentes:</text>
+				<text x="941" y="425.20000000000005" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,850) scale(1,-1)">    Callable</text>
+				<text x="941" y="412.80000000000007" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,825) scale(1,-1)"># _boton_actualizar: ttk.Button</text>
+				<text x="941" y="400.4000000000001" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,800) scale(1,-1)"># _tabla: ttk.Treeview</text>
+				<path d="M 930,392 L 1140,392 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<text x="941" y="376.0000000000001" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,752) scale(1,-1)"># _crear_tabla()</text>
+				<text x="941" y="363.60000000000014" style="font-family: Courier; font-size: 8.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,727) scale(1,-1)">+ actualizar_tabla()</text>
+			</g>
+			<g transform="">
+				<rect x="490" y="65" width="210" height="45" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="490" y="68" width="210" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,22%,41%); fill-rule: evenodd;"/>
+				<text x="547.471" y="96" style="font-family: Helvetica; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,192) scale(1,-1)">&lt;&lt;tkinter.ttk / externo&gt;&gt;</text>
+				<text x="575.4935" y="79" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,158) scale(1,-1)">Frame</text>
+			</g>
+			<rect x="50" y="65" width="380" height="60" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="62" y="107" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,214) scale(1,-1)">Funciones recibidas</text>
+			<text x="62" y="91" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,182) scale(1,-1)">Las pantallas reciben callbacks. No consultan SQLite directamente. Se muestran</text>
+			<text x="62" y="79" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,158) scale(1,-1)">    atributos y métodos relevantes.</text>
+			<rect x="760" y="65" width="380" height="60" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="772" y="107" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,214) scale(1,-1)">Conexión desde main.py</text>
+			<text x="772" y="91" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,182) scale(1,-1)">main.py entrega todos los callbacks a SQLite. Constructor resumido; las tres pestañas</text>
+			<text x="772" y="79" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,158) scale(1,-1)">    de consulta están en la página 4.</text>
+		</g>
+	</g>
+</svg>

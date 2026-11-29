@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1190.5511811023623" height="841.8897637795277" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1190 841" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1190.5511811023623" height="841.8897637795277"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-841)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1190.5511811023623" height="841.8897637795277" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="50" y="804.8897637795277" style="font-family: Helvetica-Bold; font-size: 20px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1609) scale(1,-1)">PATENTE Y PAGO</text>
+			<text x="50" y="783.8897637795277" style="font-family: Helvetica; font-size: 12px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1567) scale(1,-1)">Diagrama de clases / Historiales y recaudación</text>
+			<text x="1119.1451811023624" y="804.8897637795277" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1609) scale(1,-1)">4 / 4</text>
+			<path d="M 50,771.889764 L 1140.551181,771.889764 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="50" y="23" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,46) scale(1,-1)">+ público   - privado (__atributo)   # uso interno (_atributo, convención Python)</text>
+			<text x="909.0847811023623" y="23" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,46) scale(1,-1)">Base main: b823c66 + integración cnahuelcoy | 29/11/2026</text>
+			<path d="M 345,650 L 575,650 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 575,650 L 575,570 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<polygon points="345 650, 351 654, 357 650, 351 646" style="stroke: rgb(9%,14%,21%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,14%,21%); fill-rule: evenodd;"/>
+			<text x="360" y="660" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1320) scale(1,-1)">1</text>
+			<text x="585" y="580" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1160) scale(1,-1)">0..3</text>
+			<path d="M 850,440 L 960,440 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 960,440 L 960,610 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<polygon points="960 610, 954 598, 966 598" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<g transform="">
+				<rect x="65" y="620" width="280" height="65" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="65" y="643" width="280" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,22%,41%); fill-rule: evenodd;"/>
+				<text x="152.215" y="671" style="font-family: Helvetica; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1342) scale(1,-1)">&lt;&lt;referencia a página 3&gt;&gt;</text>
+				<text x="152.259" y="654" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1308) scale(1,-1)">VentanaPrincipal</text>
+			</g>
+			<g transform="">
+				<rect x="865" y="610" width="190" height="65" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="865" y="633" width="190" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,22%,41%); fill-rule: evenodd;"/>
+				<text x="912.471" y="661" style="font-family: Helvetica; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1322) scale(1,-1)">&lt;&lt;tkinter.ttk / externo&gt;&gt;</text>
+				<text x="940.4935" y="644" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1288) scale(1,-1)">Frame</text>
+			</g>
+			<g transform="">
+				<rect x="300" y="240" width="550" height="330" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="300" y="538" width="550" height="32" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,22%,41%); fill-rule: evenodd;"/>
+				<text x="522.2655" y="549" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1098) scale(1,-1)">PantallaConsulta</text>
+				<text x="311" y="520" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1040) scale(1,-1)">+ listar: Callable</text>
+				<text x="311" y="506" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1012) scale(1,-1)">+ columnas: tuple</text>
+				<text x="311" y="492" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,984) scale(1,-1)">+ generar_reporte: Callable [0..1]</text>
+				<text x="311" y="478" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,956) scale(1,-1)">+ patente: tk.StringVar</text>
+				<text x="311" y="464" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,928) scale(1,-1)">+ desde: tk.StringVar</text>
+				<text x="311" y="450" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,900) scale(1,-1)">+ hasta: tk.StringVar</text>
+				<text x="311" y="436" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,872) scale(1,-1)">+ modalidad: tk.StringVar</text>
+				<text x="311" y="422" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,844) scale(1,-1)">+ boton: ttk.Button</text>
+				<text x="311" y="408" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,816) scale(1,-1)">+ tabla: ttk.Treeview</text>
+				<text x="311" y="394" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,788) scale(1,-1)">+ estado: tk.StringVar</text>
+				<path d="M 300,384 L 850,384 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<text x="311" y="368" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,736) scale(1,-1)">+ __init__(padre, listar, columnas, fecha_referencia, generar_reporte=None)</text>
+				<text x="311" y="354" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,708) scale(1,-1)">+ actualizar()</text>
+			</g>
+			<rect x="65" y="90" width="1060" height="100" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="77" y="172" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,344) scale(1,-1)">Tres instancias, una clase</text>
+			<text x="77" y="156" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,312) scale(1,-1)">Estadías y Pagos muestran sus historiales. Recaudación usa los pagos filtrados y generar_reporte_recaudacion para calcular los totales.</text>
+			<text x="77" y="144" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,288) scale(1,-1)">Cada instancia mantiene sus propios filtros por patente, modalidad y fechas. Desde se incluye y hasta se excluye.</text>
+			<text x="77" y="132" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,264) scale(1,-1)">main.py crea las tres pestañas; VentanaPrincipal permite omitirlas cuando no recibe sus callbacks.</text>
+			<text x="77" y="120" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,240) scale(1,-1)">servicios.py contiene funciones para conectar cobros, salidas y contratación mensual. No añade clases al diagrama.</text>
+		</g>
+	</g>
+</svg>

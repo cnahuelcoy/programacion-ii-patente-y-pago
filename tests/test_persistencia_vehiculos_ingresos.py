@@ -13,7 +13,7 @@ from sqlalchemy.orm import sessionmaker
 
 import main
 from interfaz.pantalla_vehiculos import PantallaVehiculos
-from persistencia import conexion, ingresos, vehiculos
+from persistencia import conexion, consultas, ingresos, vehiculos
 from persistencia.modelos import Estadia, Pago, Suscripcion, Vehiculo
 
 
@@ -34,6 +34,7 @@ class PruebasPersistencia(unittest.TestCase):
             patch.object(conexion, "motor", self.motor),
             patch.object(vehiculos, "sesion_local", self.sesiones),
             patch.object(ingresos, "sesion_local", self.sesiones),
+            patch.object(consultas, "sesion_local", self.sesiones),
         ]
         for parche in parches:
             parche.start()
@@ -423,7 +424,7 @@ class PruebasPersistencia(unittest.TestCase):
             self.assertEqual(self._contar(Estadia), 1)
             ventana.return_value.mainloop.assert_called_once()
 
-    def test_main_conecta_las_pantallas_a_sqlite_y_deja_salidas_pendiente(self):
+    def test_main_conecta_las_pantallas_a_sqlite_y_habilita_salidas(self):
         def comprobar(ventana):
             ventana.withdraw()
             try:
@@ -451,7 +452,7 @@ class PruebasPersistencia(unittest.TestCase):
                     )
                     self.assertEqual(
                         ventana._pestanas.tab(ventana.pantalla_salidas, "state"),
-                        "disabled",
+                        "normal",
                     )
             finally:
                 ventana.destroy()
