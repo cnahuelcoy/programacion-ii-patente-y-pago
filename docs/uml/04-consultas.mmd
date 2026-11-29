@@ -1,0 +1,26 @@
+classDiagram
+direction TB
+class Frame {
+  <<ttk>>
+}
+class VentanaPrincipal {
+  <<referencia a 03-interfaz>>
+}
+class PantallaConsulta {
+  +Callable listar
+  +tuple columnas
+  +Callable generar_reporte
+  +StringVar patente
+  +StringVar desde
+  +StringVar hasta
+  +StringVar modalidad
+  +Button boton
+  +Treeview tabla
+  +StringVar estado
+  +__init__(padre, listar, columnas, fecha_referencia, generar_reporte)
+  +actualizar()
+}
+Frame <|-- PantallaConsulta
+VentanaPrincipal "1" *-- "0..3" PantallaConsulta : pestañas de consulta
+note for PantallaConsulta "main.py crea tres instancias: Estadías, Pagos y Recaudación. Cada una conserva sus filtros. generar_reporte es opcional."
+note for VentanaPrincipal "Los callbacks de consultas usan SQLite. servicios.py conecta las modalidades de cobro con salidas y contratación mensual; contiene funciones, no clases adicionales."

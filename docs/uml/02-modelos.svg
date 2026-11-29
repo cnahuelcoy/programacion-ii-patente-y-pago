@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1190.5511811023623" height="841.8897637795277" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1190 841" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1190.5511811023623" height="841.8897637795277"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-841)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1190.5511811023623" height="841.8897637795277" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="50" y="804.8897637795277" style="font-family: Helvetica-Bold; font-size: 20px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1609) scale(1,-1)">PATENTE Y PAGO</text>
+			<text x="50" y="783.8897637795277" style="font-family: Helvetica; font-size: 12px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1567) scale(1,-1)">Diagrama de clases / Modelos y relaciones de persistencia</text>
+			<text x="1119.1451811023624" y="804.8897637795277" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1609) scale(1,-1)">2 / 4</text>
+			<path d="M 50,771.889764 L 1140.551181,771.889764 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="50" y="23" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,46) scale(1,-1)">+ público   - privado (__atributo)   # uso interno (_atributo, convención Python)</text>
+			<text x="909.0847811023623" y="23" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,46) scale(1,-1)">Base main: b823c66 + integración cnahuelcoy | 29/11/2026</text>
+			<path d="M 595,675 L 595,710 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<polygon points="595 710, 589 698, 601 698" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 40,600 L 1160,600 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 595,600 L 595,630 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<polygon points="595 630, 589 618, 601 618" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 90,570 L 90,600 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 465,580 L 465,600 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 70,245 L 40,245 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 40,245 L 40,600 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 1130,440 L 1160,440 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 1160,440 L 1160,600 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="765.728" y="608" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1216) scale(1,-1)">heredan de Base</text>
+			<path d="M 360,470 L 450,470 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="367" y="478" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,956) scale(1,-1)">1</text>
+			<text x="413" y="478" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,956) scale(1,-1)">0..*</text>
+			<text x="389.173" y="453" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,906) scale(1,-1)">estadias</text>
+			<path d="M 215,380 L 215,280 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="225" y="366" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,732) scale(1,-1)">1</text>
+			<text x="225" y="289" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,578) scale(1,-1)">0..*</text>
+			<text x="225" y="326" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,652) scale(1,-1)">suscripciones</text>
+			<path d="M 360,215 L 400,215 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 400,215 L 400,410 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 400,410 L 450,410 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="363" y="222" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,444) scale(1,-1)">0..1</text>
+			<text x="414" y="417" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,834) scale(1,-1)">0..*</text>
+			<text x="407" y="315" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,630) scale(1,-1)">cubre</text>
+			<path d="M 760,450 L 815,450 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 815,450 L 815,420 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 815,420 L 860,420 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="765" y="434" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,868) scale(1,-1)">0..1</text>
+			<text x="825" y="403" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,806) scale(1,-1)">0..1</text>
+			<text x="784.3015" y="463" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,926) scale(1,-1)">pago / estadia</text>
+			<path d="M 360,165 L 815,165 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 815,165 L 815,330 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 815,330 L 860,330 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<text x="365" y="148" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,296) scale(1,-1)">0..1</text>
+			<text x="825" y="337" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,674) scale(1,-1)">0..1</text>
+			<text x="555.74925" y="174" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,348) scale(1,-1)">pago / suscripcion</text>
+			<g transform="">
+				<rect x="465" y="710" width="260" height="43" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="465" y="711" width="260" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,35%,34%); fill-rule: evenodd;"/>
+				<text x="539.47" y="739" style="font-family: Helvetica; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1478) scale(1,-1)">&lt;&lt;SQLAlchemy / externo&gt;&gt;</text>
+				<text x="544.781" y="722" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1444) scale(1,-1)">DeclarativeBase</text>
+			</g>
+			<g transform="">
+				<rect x="465" y="630" width="260" height="45" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="465" y="633" width="260" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,35%,34%); fill-rule: evenodd;"/>
+				<text x="551.7235" y="661" style="font-family: Helvetica; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1322) scale(1,-1)">&lt;&lt;base declarativa&gt;&gt;</text>
+				<text x="579.465" y="644" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1288) scale(1,-1)">Base</text>
+			</g>
+			<g transform="">
+				<rect x="70" y="380" width="290" height="190" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="70" y="528" width="290" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,35%,34%); fill-rule: evenodd;"/>
+				<text x="193.9895" y="556" style="font-family: Helvetica; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1112) scale(1,-1)">&lt;&lt;ORM&gt;&gt;</text>
+				<text x="187.908" y="539" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1078) scale(1,-1)">Vehiculo</text>
+				<text x="81" y="510" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1020) scale(1,-1)">+ id: int {PK}</text>
+				<text x="81" y="496" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,992) scale(1,-1)">+ patente: str {unique}</text>
+				<text x="81" y="482" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,964) scale(1,-1)">+ nombre_responsable: str</text>
+				<text x="81" y="468" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,936) scale(1,-1)">+ telefono: str [0..1]</text>
+				<text x="81" y="454" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,908) scale(1,-1)">+ correo: str [0..1]</text>
+			</g>
+			<g transform="">
+				<rect x="450" y="380" width="310" height="200" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="450" y="538" width="310" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,35%,34%); fill-rule: evenodd;"/>
+				<text x="583.9895" y="566" style="font-family: Helvetica; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1132) scale(1,-1)">&lt;&lt;ORM&gt;&gt;</text>
+				<text x="581.8795" y="549" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1098) scale(1,-1)">Estadia</text>
+				<text x="461" y="520" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1040) scale(1,-1)">+ id: int {PK}</text>
+				<text x="461" y="506" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1012) scale(1,-1)">+ vehiculo_id: int {FK}</text>
+				<text x="461" y="492" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,984) scale(1,-1)">+ fecha_ingreso: datetime</text>
+				<text x="461" y="478" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,956) scale(1,-1)">+ fecha_salida: datetime [0..1]</text>
+				<text x="461" y="464" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,928) scale(1,-1)">+ modalidad: str</text>
+				<text x="461" y="450" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,900) scale(1,-1)">+ suscripcion_id: int [0..1] {FK}</text>
+			</g>
+			<g transform="">
+				<rect x="70" y="130" width="290" height="150" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="70" y="238" width="290" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,35%,34%); fill-rule: evenodd;"/>
+				<text x="193.9895" y="266" style="font-family: Helvetica; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,532) scale(1,-1)">&lt;&lt;ORM&gt;&gt;</text>
+				<text x="177.79399999999998" y="249" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,498) scale(1,-1)">Suscripcion</text>
+				<text x="81" y="220" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,440) scale(1,-1)">+ id: int {PK}</text>
+				<text x="81" y="206" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,412) scale(1,-1)">+ vehiculo_id: int {FK}</text>
+				<text x="81" y="192" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,384) scale(1,-1)">+ fecha_inicio: datetime</text>
+				<text x="81" y="178" style="font-family: Courier; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,356) scale(1,-1)">+ fecha_termino: datetime</text>
+			</g>
+			<g transform="">
+				<rect x="860" y="290" width="270" height="190" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="860" y="438" width="270" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,35%,34%); fill-rule: evenodd;"/>
+				<text x="973.9895" y="466" style="font-family: Helvetica; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,932) scale(1,-1)">&lt;&lt;ORM&gt;&gt;</text>
+				<text x="979.1075" y="449" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,898) scale(1,-1)">Pago</text>
+				<text x="871" y="420" style="font-family: Courier; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,840) scale(1,-1)">+ id: int {PK}</text>
+				<text x="871" y="407" style="font-family: Courier; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,814) scale(1,-1)">+ monto: int</text>
+				<text x="871" y="394" style="font-family: Courier; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,788) scale(1,-1)">+ fecha_pago: datetime</text>
+				<text x="871" y="381" style="font-family: Courier; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,762) scale(1,-1)">+ modalidad: str</text>
+				<text x="871" y="368" style="font-family: Courier; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,736) scale(1,-1)">+ estadia_id: int [0..1] {FK, unique}</text>
+				<text x="871" y="355" style="font-family: Courier; font-size: 9px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,710) scale(1,-1)">+ suscripcion_id: int [0..1] {FK, unique}</text>
+			</g>
+			<rect x="440" y="215" width="335" height="100" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="452" y="297" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,594) scale(1,-1)">Restricciones</text>
+			<text x="452" y="281" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,562) scale(1,-1)">Máximo una estadía activa por vehículo.</text>
+			<text x="452" y="269" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,538) scale(1,-1)">El monto de un pago es mayor que cero.</text>
+			<text x="452" y="257" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,514) scale(1,-1)">Estadia y Suscripcion no declaran métodos propios; sus operaciones están</text>
+			<text x="452" y="245" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,490) scale(1,-1)">    en persistencia/.</text>
+			<rect x="70" y="48" width="1060" height="66" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="82" y="96" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,192) scale(1,-1)">Origen exclusivo del pago (XOR)</text>
+			<text x="82" y="80" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,160) scale(1,-1)">Cada Pago pertenece a una Estadia o una Suscripcion, nunca a ambas. La multiplicidad 0..1 refleja las claves opcionales del ORM.</text>
+			<text x="82" y="68" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,136) scale(1,-1)">La contratación y su pago se guardan juntos. Las estadías cubiertas no crean otro pago. PK: clave primaria; FK: clave foránea.</text>
+		</g>
+	</g>
+</svg>

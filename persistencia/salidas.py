@@ -7,10 +7,11 @@ from persistencia.validaciones import obtener_fecha_pago, validar_fecha, validar
 from persistencia.vehiculos import _buscar_vehiculo_por_patente, _normalizar_patente
 
 
-def registrar_salida(patente, fecha_salida, monto, fecha_pago=None):
+def registrar_salida(patente, fecha_salida, monto=None, fecha_pago=None, *, calcular_importe=None):
     patente = _normalizar_patente(patente)
     validar_fecha(fecha_salida, "La fecha de salida")
-    validar_monto(monto, permitir_cero=True)
+    if calcular_importe is None:
+        validar_monto(monto, permitir_cero=True)
     fecha_registro = obtener_fecha_pago(fecha_pago)
 
     sesion = sesion_local()
@@ -35,6 +36,9 @@ def registrar_salida(patente, fecha_salida, monto, fecha_pago=None):
             raise ValueError("La salida no puede ser anterior al ingreso.")
         if estadia.modalidad not in ("minuto", "diaria", "mensual"):
             raise ValueError("La modalidad de la estadía no es válida.")
+        if calcular_importe is not None:
+            monto = calcular_importe(estadia.modalidad, estadia.fecha_ingreso, fecha_salida)
+            validar_monto(monto, permitir_cero=True)
         if estadia.modalidad == "mensual":
             if estadia.suscripcion_id is None:
                 raise ValueError("La estadía mensual no tiene una suscripción asociada.")

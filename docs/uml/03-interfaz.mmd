@@ -1,0 +1,85 @@
+classDiagram
+direction TB
+class Tk {
+  <<Tkinter>>
+}
+class Frame {
+  <<ttk>>
+}
+class VentanaPrincipal {
+  #Notebook _pestanas
+  +PantallaVehiculos pantalla_vehiculos
+  +PantallaIngresos pantalla_ingresos
+  +PantallaSalidas pantalla_salidas
+  +PantallaSuscripciones pantalla_suscripciones
+  +PantallaPresentes pantalla_presentes
+  +__init__(registrar_vehiculo, listar_vehiculos, registrar_ingreso, registrar_salida, contratar_suscripcion, listar_vehiculos_presentes, listar_historial_estadias, listar_pagos, generar_reporte_recaudacion)
+}
+class PantallaVehiculos {
+  +tuple COLUMNAS$
+  +tuple CAMPOS$
+  #Callable _registrar_vehiculo
+  #Callable _listar_vehiculos
+  #dict _variables
+  #dict _entradas
+  #Treeview _tabla
+  +__init__(master, registrar_vehiculo, listar_vehiculos)
+  #_crear_formulario()
+  #_crear_tabla()
+  +registrar()
+  +actualizar_tabla()
+  +limpiar_formulario()
+}
+class PantallaIngresos {
+  +tuple MODALIDADES$
+  #Callable _registrar_ingreso
+  #dict _variables
+  #StringVar _resultado
+  #Entry _entrada_patente
+  +__init__(master, registrar_ingreso)
+  #_crear_formulario()
+  +poner_fecha_actual()
+  +registrar()
+}
+class PantallaSalidas {
+  #Callable _registrar_salida
+  #dict _variables
+  #StringVar _resultado
+  #Entry _entrada_patente
+  +__init__(master, registrar_salida)
+  #_crear_formulario()
+  +poner_fecha_actual()
+  +registrar()
+}
+class PantallaSuscripciones {
+  #Callable _contratar_suscripcion
+  #dict _variables
+  #StringVar _resultado
+  #Entry _entrada_patente
+  +__init__(master, contratar_suscripcion)
+  #_crear_formulario()
+  +poner_fecha_actual()
+  +contratar()
+}
+class PantallaPresentes {
+  +tuple COLUMNAS$
+  #Callable _listar_vehiculos_presentes
+  #Button _boton_actualizar
+  #Treeview _tabla
+  +__init__(master, listar_vehiculos_presentes)
+  #_crear_tabla()
+  +actualizar_tabla()
+}
+Tk <|-- VentanaPrincipal
+Frame <|-- PantallaVehiculos
+Frame <|-- PantallaIngresos
+Frame <|-- PantallaSalidas
+Frame <|-- PantallaSuscripciones
+Frame <|-- PantallaPresentes
+VentanaPrincipal "1" *-- "1" PantallaVehiculos
+VentanaPrincipal "1" *-- "1" PantallaIngresos
+VentanaPrincipal "1" *-- "1" PantallaSalidas
+VentanaPrincipal "1" *-- "0..1" PantallaSuscripciones
+VentanaPrincipal "1" *-- "0..1" PantallaPresentes
+note for VentanaPrincipal "Los últimos seis callbacks tienen valor predeterminado None. main.py entrega todos. Las pestañas de consulta se detallan en 04-consultas.mmd."
+note for PantallaVehiculos "Las pantallas reciben funciones como argumentos. No acceden directamente a SQLite. # indica uso interno por convención Python."

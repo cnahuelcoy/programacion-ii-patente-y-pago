@@ -1,0 +1,55 @@
+classDiagram
+direction TB
+class DeclarativeBase {
+  <<SQLAlchemy>>
+}
+class Base {
+  <<base declarativa>>
+}
+class Vehiculo {
+  <<ORM>>
+  +int id
+  +str patente
+  +str nombre_responsable
+  +str telefono
+  +str correo
+}
+class Estadia {
+  <<ORM>>
+  +int id
+  +int vehiculo_id
+  +datetime fecha_ingreso
+  +datetime fecha_salida
+  +str modalidad
+  +int suscripcion_id
+}
+class Suscripcion {
+  <<ORM>>
+  +int id
+  +int vehiculo_id
+  +datetime fecha_inicio
+  +datetime fecha_termino
+}
+class Pago {
+  <<ORM>>
+  +int id
+  +int monto
+  +datetime fecha_pago
+  +str modalidad
+  +int estadia_id
+  +int suscripcion_id
+}
+DeclarativeBase <|-- Base
+Base <|-- Vehiculo
+Base <|-- Estadia
+Base <|-- Suscripcion
+Base <|-- Pago
+Vehiculo "1" -- "0..*" Estadia : estadias / vehiculo
+Vehiculo "1" -- "0..*" Suscripcion : suscripciones / vehiculo
+Suscripcion "0..1" -- "0..*" Estadia : estadias / suscripcion
+Estadia "0..1" -- "0..1" Pago : pago / estadia
+Suscripcion "0..1" -- "0..1" Pago : pago / suscripcion
+note for Vehiculo "id: PK; patente: única. telefono y correo admiten NULL."
+note for Estadia "id: PK; vehiculo_id y suscripcion_id: FK. fecha_salida y suscripcion_id admiten NULL. Máximo una estadía activa por vehículo."
+note for Suscripcion "id: PK; vehiculo_id: FK. El ORM permite pago opcional; registrar una contratación exige crear su pago en la misma transacción."
+note for Pago "id: PK; monto mayor que cero. estadia_id y suscripcion_id son FK únicas y opcionales: exactamente una debe tener valor, nunca ambas (XOR)."

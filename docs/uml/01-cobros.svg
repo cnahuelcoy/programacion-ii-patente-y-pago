@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1190.5511811023623" height="841.8897637795277" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1190 841" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1190.5511811023623" height="841.8897637795277"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-841)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1190.5511811023623" height="841.8897637795277" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="50" y="804.8897637795277" style="font-family: Helvetica-Bold; font-size: 20px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1609) scale(1,-1)">PATENTE Y PAGO</text>
+			<text x="50" y="783.8897637795277" style="font-family: Helvetica; font-size: 12px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1567) scale(1,-1)">Diagrama de clases / Modalidades de cobro</text>
+			<text x="1119.1451811023624" y="804.8897637795277" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1609) scale(1,-1)">1 / 4</text>
+			<path d="M 50,771.889764 L 1140.551181,771.889764 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="50" y="23" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,46) scale(1,-1)">+ público   - privado (__atributo)   # uso interno (_atributo, convención Python)</text>
+			<text x="909.0847811023623" y="23" style="font-family: Helvetica; font-size: 8.8px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,46) scale(1,-1)">Base main: b823c66 + integración cnahuelcoy | 29/11/2026</text>
+			<path d="M 595,630 L 595,700 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<polygon points="595 700, 589 688, 601 688" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 215,475 L 975,475 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 595,475 L 595,520 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<polygon points="595 520, 589 508, 601 508" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 215,430 L 215,475 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 595,430 L 595,475 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<path d="M 975,430 L 975,475 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<g transform="">
+				<rect x="490" y="700" width="210" height="43" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="490" y="701" width="210" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(11%,22%,37%); fill-rule: evenodd;"/>
+				<text x="558.4735" y="729" style="font-family: Helvetica; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1458) scale(1,-1)">&lt;&lt;abc / externo&gt;&gt;</text>
+				<text x="580.921" y="712" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1424) scale(1,-1)">ABC</text>
+			</g>
+			<g transform="">
+				<rect x="390" y="520" width="410" height="110" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="390" y="588" width="410" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(11%,22%,37%); fill-rule: evenodd;"/>
+				<text x="568.4815" y="616" style="font-family: Helvetica; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1232) scale(1,-1)">&lt;&lt;abstract&gt;&gt;</text>
+				<text x="543.7215" y="599" style="font-family: Helvetica-BoldOblique; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1198) scale(1,-1)">ModalidadCobro</text>
+				<text x="401" y="570" style="font-family: Courier-Oblique; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,1140) scale(1,-1)">+ calcular_importe(ingreso: datetime, salida: datetime): int</text>
+			</g>
+			<g transform="">
+				<rect x="50" y="230" width="330" height="200" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="50" y="398" width="330" height="32" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(11%,22%,37%); fill-rule: evenodd;"/>
+				<text x="163.728" y="409" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,818) scale(1,-1)">CobroPorMinuto</text>
+				<text x="61" y="380" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,760) scale(1,-1)">- __tarifa: int</text>
+				<text x="61" y="366.6" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,733) scale(1,-1)">+ tarifa: int {get, set}</text>
+				<path d="M 50,357.2 L 380,357.2 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<text x="61" y="341.20000000000005" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,682) scale(1,-1)">+ __init__(tarifa: int)</text>
+				<text x="61" y="327.80000000000007" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,655) scale(1,-1)">+ calcular_importe(ingreso: datetime, salida:</text>
+				<text x="61" y="314.4000000000001" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,628) scale(1,-1)">    datetime): int</text>
+			</g>
+			<g transform="">
+				<rect x="430" y="230" width="330" height="200" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="430" y="398" width="330" height="32" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(11%,22%,37%); fill-rule: evenodd;"/>
+				<text x="557.443" y="409" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,818) scale(1,-1)">CobroDiario</text>
+				<text x="441" y="380" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,760) scale(1,-1)">- __tarifa: int</text>
+				<text x="441" y="366.6" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,733) scale(1,-1)">+ tarifa: int {get, set}</text>
+				<path d="M 430,357.2 L 760,357.2 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<text x="441" y="341.20000000000005" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,682) scale(1,-1)">+ __init__(tarifa: int)</text>
+				<text x="441" y="327.80000000000007" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,655) scale(1,-1)">+ calcular_importe(ingreso: datetime, salida:</text>
+				<text x="441" y="314.4000000000001" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,628) scale(1,-1)">    datetime): int</text>
+			</g>
+			<g transform="">
+				<rect x="810" y="230" width="330" height="200" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+				<rect x="810" y="398" width="330" height="32" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(11%,22%,37%); fill-rule: evenodd;"/>
+				<text x="929.8575" y="409" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,818) scale(1,-1)">CobroMensual</text>
+				<text x="821" y="380" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,760) scale(1,-1)">- __tarifa: int</text>
+				<text x="821" y="366.6" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,733) scale(1,-1)">+ tarifa: int {get, set}</text>
+				<path d="M 810,357.2 L 1140,357.2 Z" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 0.7;"/>
+				<text x="821" y="341.20000000000005" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,682) scale(1,-1)">+ __init__(tarifa: int)</text>
+				<text x="821" y="327.80000000000007" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,655) scale(1,-1)">+ calcular_importe(ingreso: datetime, salida:</text>
+				<text x="821" y="314.4000000000001" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,628) scale(1,-1)">    datetime): int</text>
+				<text x="821" y="301.0000000000001" style="font-family: Courier; font-size: 9.4px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,602) scale(1,-1)">+ calcular_importe_contratacion(): int</text>
+			</g>
+			<rect x="50" y="80" width="1090" height="100" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="62" y="162" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,324) scale(1,-1)">Polimorfismo y encapsulamiento</text>
+			<text x="62" y="146" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,292) scale(1,-1)">Las tres clases concretas implementan el mismo método abstracto calcular_importe. La propiedad tarifa valida enteros positivos y rechaza bool.</text>
+			<text x="62" y="134" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,268) scale(1,-1)">CobroPorMinuto redondea minutos; CobroDiario redondea bloques de 24 horas. Ambos tienen un mínimo de una unidad.</text>
+			<text x="62" y="122" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,244) scale(1,-1)">CobroMensual separa la contratación (tarifa mensual) de una estadía cubierta (cobro adicional cero).</text>
+			<text x="62" y="110" style="font-family: Helvetica; font-size: 9.3px;fill: rgb(9%,14%,21%); stroke:none;" transform="translate(0,220) scale(1,-1)">Las reglas de vigencia se implementan como funciones en dominio/suscripciones.py; no son clases adicionales.</text>
+		</g>
+	</g>
+</svg>

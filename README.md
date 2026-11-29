@@ -1,81 +1,64 @@
 # Patente y Pago
 
-Proyecto de Programación II para administrar un estacionamiento y sus cobros por minuto, día y suscripción mensual. Desarrollado con Python, Tkinter, SQLAlchemy y SQLite.
+Proyecto de Programación II para registrar vehículos, controlar entradas y salidas, contratar suscripciones mensuales y consultar historiales y recaudación. Desarrollado en Python con Tkinter, SQLAlchemy y SQLite.
 
-## Integrantes y tareas
+## Equipo
 
-| Integrante | GitHub | Correo institucional |
+| Integrante | GitHub | Tareas |
 | --- | --- | --- |
-| Gonzalo Albornoz | @galbornoz-uct | galbornoz2026@alu.uct.cl |
-| Carlos Nahuelcoy | @cnahuelcoy | cnahuelcoy2026@alu.uct.cl |
-| Rodrigo Sevilla | @rsevilla1 | rsevilla2026@alu.uct.cl |
+| Gonzalo Albornoz | [@galbornoz-uct](https://github.com/galbornoz-uct) | Cobros, vigencia mensual y reportes. |
+| Carlos Nahuelcoy | [@cnahuelcoy](https://github.com/cnahuelcoy) | Base de datos, registros, pagos y consultas. |
+| Rodrigo Sevilla | [@rsevilla1](https://github.com/rsevilla1) | Ventanas, formularios y conexión con el sistema. |
 
-- Gonzalo: cálculos de cobro, vigencia mensual y reportes.
-- Carlos: base de datos, registros, pagos y consultas.
-- Rodrigo: pantallas, formularios y conexión con el sistema.
-
-Entre los tres probamos el programa y preparamos el informe, UML y presentación.
+Entre los tres probamos el programa y preparamos la documentación. Si alguien necesita ayuda, puede pedirla al equipo.
 
 ## Instalación y ejecución
 
-Probado con Python 3.12. Se necesita Tkinter. Desde la carpeta del proyecto, en Windows:
-
+Se necesita Python 3.12 o superior con Tkinter. Desde la carpeta del proyecto, en Windows:
+V
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe main.py
 ```
 
-La aplicación crea `estacionamiento.db` automáticamente y conserva los datos al cerrarse.
+SQLite viene con Python. La aplicación crea `estacionamiento.db` y conserva los datos al cerrarse. No se necesita activar el entorno para usar estos comandos.
+
+## Tarifas
+
+| Modalidad | Cobro |
+| --- | --- |
+| Minuto | $50 por minuto iniciado, mínimo uno. |
+| Diaria | $5.000 por bloque iniciado de 24 horas, mínimo uno. |
+| Mensual | $30.000 por 30 días consecutivos. |
+
+Las tarifas están en `servicios.py`. Una suscripción vigente al ingresar cubre toda esa estadía, aunque venza antes de la salida. Su contratación genera un pago; las estadías cubiertas no generan otro.
 
 ## Ejemplo de uso
 
-En Vehículos, registra `ABCD12`, el nombre del responsable y un teléfono o correo. En Ingresos, escribe esa patente, revisa la fecha y elige minuto o diaria. Al confirmar, el ingreso queda guardado en SQLite.
+1. En **Vehículos**, registra `ABCD12`, el responsable y un teléfono o correo. El teléfono admite números y un `+` inicial opcional.
+2. En **Ingresos**, escribe la patente, elige minuto o diaria y registra la entrada. Si existe una suscripción vigente, se aplica automáticamente.
+3. En **Presentes**, pulsa **Actualizar** para ver los vehículos dentro. En **Salidas**, registra la salida para calcular el cobro y guardar el pago.
+4. En **Suscripciones**, puedes contratar la cobertura mensual. En **Estadías**, **Pagos** y **Recaudación**, consulta por patente, modalidad y fechas.
 
-## Tarifas de prueba
+Las fechas de consulta usan `dd/mm/aaaa`: desde se incluye y hasta se excluye. Para consultar un día completo, usa el siguiente como fecha final. Pulsa **Actualizar** para aplicar los filtros.
 
-| Modalidad | Valor |
-| --- | --- |
-| Minuto | $50 por minuto iniciado, mínimo uno |
-| Diaria | $5.000 por bloque iniciado de 24 horas, mínimo uno |
-| Mensual | $30.000 por 30 días; las estadías cubiertas no tienen cobro adicional |
-
-Son valores de la demostración. Falta confirmar las tarifas definitivas y conectarlas al flujo real.
-
-## Pruebas
+## Pruebas y datos de ejemplo
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-Las pruebas usan datos temporales. Para probar todas las pantallas con datos en memoria, consulta [interfaz/README.md](interfaz/README.md).
-
-## Datos de ejemplo
-
-En una copia nueva del proyecto, antes de registrar datos:
+Las pruebas usan bases temporales. Para generar seis vehículos con estadías, suscripciones y pagos de ejemplo, antes de registrar datos:
 
 ```powershell
 .\.venv\Scripts\python.exe datos_ejemplo.py
 ```
 
-Crea seis vehículos, estadías y pagos con fechas de noviembre de 2026. Se niega a sobrescribir una base existente. Las consultas y filtros se explican en [persistencia/README.md](persistencia/README.md).
+El generador se niega a sobrescribir una base existente. Las fechas de ejemplo corresponden a noviembre de 2026.
 
-En Windows también se puede ejecutar `py -m unittest discover -s tests -v`.
-Las pruebas de `CobroDiario` cubren cero, 24 horas, 24 horas y un minuto,
-tarifas inválidas, tipos de fecha y salida anterior al ingreso. Las de
-`CobroMensual` comprueban que la contratación cuesta la tarifa configurada,
-que finalizar estadías cubiertas cuesta cero y que las validaciones de tarifa
-y fechas se aplican. También se comprueba que las clases concretas se usan
-mediante el mismo método polimórfico.
+## Organización y documentación
 
-## Cuarto PR: reportes de recaudación
+`dominio/` contiene las reglas de cobro; `persistencia/`, los modelos y consultas; `interfaz/`, las pantallas. `servicios.py` conecta los cobros con el registro de operaciones y `reportes.py` procesa la recaudación.
 
-`generar_reporte_recaudacion(pagos, fecha_desde, fecha_hasta, modalidad)`
-devuelve el total y su distribución. El rango de `fecha_pago` incluye desde y
-excluye hasta; cada `pago_id` se cuenta una vez.
-
-## Estado actual
-
-En `main.py`, las pestañas Estadías, Pagos y Recaudación permiten consultar por patente, modalidad y fechas (desde incluida, hasta excluida). Para consultar un solo día, usa el siguiente como fecha final. Pulsa Actualizar para aplicar los filtros. Las pantallas de salidas, suscripciones y presentes siguen disponibles en la demo.
-
-Para la entrega también quedan el informe con evidencias, el UML actualizado y el ZIP solicitado en Blackboard.
+El [UML actualizado](docs/uml/README.md) está disponible en PDF y formato editable. Queda completar el informe con las evidencias de pruebas y preparar el ZIP para Blackboard. El repositorio compartido es [programacion-ii-patente-y-pago](https://github.com/cnahuelcoy/programacion-ii-patente-y-pago).
