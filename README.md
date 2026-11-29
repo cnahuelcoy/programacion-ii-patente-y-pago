@@ -76,6 +76,6 @@ excluye hasta; cada `pago_id` se cuenta una vez.
 
 ## Estado actual
 
-Vehículos e ingresos funcionan con SQLite. Ya existen salidas, suscripciones, pagos, vehículos presentes, historiales, filtros y datos de ejemplo; falta completar su conexión con todas las pantallas, incluido el reporte de recaudación.
+En `main.py`, las pestañas Estadías, Pagos y Recaudación permiten consultar por patente, modalidad y fechas (desde incluida, hasta excluida). Para consultar un solo día, usa el siguiente como fecha final. Pulsa Actualizar para aplicar los filtros. Las pantallas de salidas, suscripciones y presentes siguen disponibles en la demo.
 
 Para la entrega también quedan el informe con evidencias, el UML actualizado y el ZIP solicitado en Blackboard.
