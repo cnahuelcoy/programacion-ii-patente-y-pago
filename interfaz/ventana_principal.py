@@ -8,6 +8,7 @@ interfaz no depende de dónde vienen los datos.
 import tkinter as tk
 from tkinter import ttk
 
+from interfaz.pantalla_consulta import ESTADIAS, PAGOS, RECAUDACION, PantallaConsulta
 from interfaz.pantalla_ingresos import PantallaIngresos
 from interfaz.pantalla_presentes import PantallaPresentes
 from interfaz.pantalla_salidas import PantallaSalidas
@@ -24,6 +25,9 @@ class VentanaPrincipal(tk.Tk):
         registrar_salida=None,
         contratar_suscripcion=None,
         listar_vehiculos_presentes=None,
+        listar_historial_estadias=None,
+        listar_pagos=None,
+        generar_reporte_recaudacion=None,
     ):
         super().__init__()
         self.title("Patente y Pago")
@@ -59,5 +63,14 @@ class VentanaPrincipal(tk.Tk):
             )
             self._pestanas.add(self.pantalla_presentes, text="Presentes")
 
-        # Próximos PR: agregar aquí las pestañas de suscripciones,
-        # historial y reportes con self._pestanas.add(...).
+        if listar_historial_estadias is not None:
+            estadias = PantallaConsulta(self._pestanas, listar_historial_estadias, ESTADIAS, "ingreso")
+            self._pestanas.add(estadias, text="Estadías")
+        if listar_pagos is not None:
+            pagos = PantallaConsulta(self._pestanas, listar_pagos, PAGOS, "pago")
+            self._pestanas.add(pagos, text="Pagos")
+            if generar_reporte_recaudacion is not None:
+                recaudacion = PantallaConsulta(
+                    self._pestanas, listar_pagos, RECAUDACION, "pago", generar_reporte_recaudacion
+                )
+                self._pestanas.add(recaudacion, text="Recaudación")
